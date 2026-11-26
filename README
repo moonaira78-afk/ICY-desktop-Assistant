@@ -1,0 +1,37 @@
+# ICY – AI Desktop Assistant
+
+ICY is an AI-powered desktop assistant built with Python, PySide6, and Groq AI.
+
+Designed to provide fast, intelligent, and natural-language responses through a simple desktop interface.
+
+## Features
+
+- AI-powered conversations
+- Real-time responses
+- Clean desktop interface
+- Python and PySide6 architecture
+- Secure backend-based AI integration
+
+## Technology Stack
+
+- Python
+- PySide6
+- FastAPI
+- Groq API
+- Requests
+
+## Project Status
+
+ICY is currently under development. More features and improvements are planned.
+
+## Security
+
+API credentials are stored in environment variables and must never be committed to the repository.
+
+## Developer
+
+Created as an independent AI assistant project.
+
+## License
+
+License information will be added in a future update.
